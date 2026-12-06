@@ -1,0 +1,16 @@
+{
+  "name": "Sunset Heat: Port Solara",
+  "short_name": "Sunset Heat",
+  "description": "A neon crime clicker. Tap, hire a crew, pull off heists, collect cars and become a legend.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "portrait",
+  "background_color": "#13051f",
+  "theme_color": "#1a0730",
+  "icons": [
+    { "src": "icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
